@@ -44,9 +44,7 @@ title and headings use Outfit (loaded from Google Fonts). The title takes the lo
 
 ## Links
 
-- Paper: not linked yet. The Paper button and the navigation bar's Paper link carry a `data-soon` attribute: they are
-  shown as pending (with a "soon" badge) and do not navigate, with or without JavaScript. To publish the link, put the
-  PDF at `static/paper/MoSk.pdf`, set it as their `href` and remove `data-soon` in `index.html`.
+- Paper: `static/paper/MoSk.pdf` (hero button, navigation bar and footer)
 - arXiv: https://arxiv.org/abs/XXXX.XXXXX (hero button, footer and BibTeX). A link whose arXiv ID is not assigned yet is shown as
   pending in the same way as a `data-soon` link, and becomes a normal link once the ID is filled in.
 - Code: https://github.com/KAIST-VICLab/MoSk
