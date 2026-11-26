@@ -45,6 +45,5 @@ title and headings use Outfit (loaded from Google Fonts). The title takes the lo
 ## Links
 
 - Paper: `static/paper/MoSk.pdf` (hero button, navigation bar and footer)
-- arXiv: https://arxiv.org/abs/XXXX.XXXXX (hero button, footer and BibTeX). A link whose arXiv ID is not assigned yet is shown as
-  pending in the same way as a `data-soon` link, and becomes a normal link once the ID is filled in.
+- arXiv: [arXiv:2611.34022](https://arxiv.org/abs/2611.34022) (hero button, footer and BibTeX)
 - Code: https://github.com/KAIST-VICLab/MoSk
